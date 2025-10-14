@@ -16,6 +16,6 @@ Nmap's official binaries are dynamically linked. That means you won't likely be 
 
 ## Solution
 
-Creating your own static Nmap binary! This way you know exactly what's going into that file, instad of risking a nasty surprise. All the code contained in this repo is open-source, so you can see exactly what's happening behind the scenes. You can even copy/paste the command from [line XX of main.go](./main.go:16), subtitute the variables yourself manually, and run it in your terminal. Alternatively, you can grab the sample from the PTP blog post :)
+Creating your own static Nmap binary! This way you know exactly what's going into that file, instad of risking a nasty surprise. All the code contained in this repo is open-source, so you can see exactly what's happening behind the scenes. You can even copy/paste the command from [line 17 of main.go](https://github.com/0x5ubt13/static_nmap_binary_generator/blob/7d2e943412287c91be076ffb014d37eafe66cb31/main.go#L17), subtitute the variables yourself manually, and run it in your terminal. Alternatively, you can grab the sample from the PTP blog post :)
 
 
