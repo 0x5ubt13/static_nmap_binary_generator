@@ -108,7 +108,7 @@ func getFlags() *tview.Form {
 		form = tview.NewForm().
 			AddInputField("Target architecture", "amd64", 20, nil, nil).
 			AddDropDown("Target OS", []string{"linux", "windows", "darwin"}, 0, nil).
-			AddInputField("Nmap Version", "7.98", 20, nil, nil).
+			AddInputField("Nmap Version", "7.99", 20, nil, nil).
 			AddInputField("OpenSSL Version", "1.1.1w", 20, nil, nil).
 			AddInputField("PCRE2 Version", "10.43", 20, nil, nil).
 			AddButton("Run", func() {
